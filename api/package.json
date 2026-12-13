@@ -4,9 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "dev": "node --watch src/server.js",
-  "start": "node src/server.js"
-},
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

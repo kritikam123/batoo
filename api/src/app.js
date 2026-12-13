@@ -1,4 +1,7 @@
 const express = require('express');
+
+//same here:
+// import {express} from 'express'
 const pool = require('./db');
 
 const app = express();
